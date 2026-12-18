@@ -1,6 +1,6 @@
 # InternTrack (interactive mockup)
 
-![InternTrack cover](docs/cover.png)
+![InternTrack cover](docs/cover-logo.png)
 
 A personal dashboard to follow a job and internship search: applications, deadlines, interviews, courses, and the mail, calendar and tasks around them.
 
