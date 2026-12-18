@@ -1,8 +1,31 @@
 # InternTrack (interactive mockup)
 
+![InternTrack cover](docs/cover.png)
+
 A personal dashboard to follow a job and internship search: applications, deadlines, interviews, courses, and the mail, calendar and tasks around them.
 
 This repository is a **mockup**. It shows how the product looks and feels, using invented data only. The real application is private and is not part of this repository.
+
+## Screenshots
+
+| Dashboard | Tracker |
+|---|---|
+| ![Dashboard](docs/dashboard.png) | ![Tracker](docs/tracker.png) |
+
+| Search plan | Courses |
+|---|---|
+| ![Search plan](docs/search-plan.png) | ![Courses](docs/courses.png) |
+
+| Inbox | Light theme |
+|---|---|
+| ![Inbox](docs/inbox.png) | ![Dashboard, light theme](docs/dashboard-light.png) |
+
+On a phone:
+
+<p>
+  <img src="docs/phone-dashboard.png" alt="Dashboard on a phone" width="260">
+  <img src="docs/phone-courses.png" alt="Courses on a phone" width="260">
+</p>
 
 ## What you can try
 
