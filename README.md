@@ -2,6 +2,8 @@
 
 ![InternTrack cover](docs/cover-v3.png)
 
+**[Try it live](https://matteobernabei.github.io/interntrack-mockup/)**: no download, no sign-up.
+
 A personal dashboard to follow a job and internship search: applications, deadlines, interviews, courses, and the mail, calendar and tasks around them.
 
 ## Why it exists
