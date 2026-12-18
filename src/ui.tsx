@@ -10,7 +10,7 @@ export function Badge({ status }: { status: Status }) {
 export function Tile({ name, logo }: { name: string; logo?: string }) {
   return (
     <span className="tile" aria-hidden="true">
-      {logo ? <img src={`/logos/${logo}.png`} alt="" /> : name.charAt(0)}
+      {logo ? <img src={`${import.meta.env.BASE_URL}logos/${logo}.png`} alt="" /> : name.charAt(0)}
     </span>
   );
 }

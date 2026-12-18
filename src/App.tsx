@@ -77,7 +77,7 @@ export default function App() {
     <LangCtx.Provider value={ctx}>
       <header className="top">
         <div className="brand">
-          <img src={theme === 'dark' ? '/logos/brand-white.png' : '/logos/brand-black.png'} alt="" />
+          <img src={`${import.meta.env.BASE_URL}logos/${theme === 'dark' ? 'brand-white' : 'brand-black'}.png`} alt="" />
           <span>InternTrack</span>
         </div>
         <nav className="nav" aria-label="Main">
