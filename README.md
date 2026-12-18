@@ -4,7 +4,19 @@
 
 A personal dashboard to follow a job and internship search: applications, deadlines, interviews, courses, and the mail, calendar and tasks around them.
 
-This repository is a **mockup**. It shows how the product looks and feels, using invented data only. The real application is private and is not part of this repository.
+## Why it exists
+
+A job search is scattered: applications in a spreadsheet, deadlines in a calendar, replies buried in an inbox, courses in a bookmarks folder. InternTrack puts them in one place and answers one question every day: **what should I do next?**
+
+- It shows what is urgent first, so a follow-up or an interview never slips.
+- It keeps the whole pipeline visible, from "to apply" to "offer", with a weekly goal to keep a steady pace.
+- It connects the search to the rest of the work: a plan of roles and cities, courses and certificates, and the mail and tasks around each application.
+
+## About this mockup
+
+This repository is the **initial state** of the product, rebuilt as a mockup: it shows the structure, the look and the feel, using invented data only.
+
+The product I use today is **much more advanced**, with a considerably better user experience. It is private and is not shown here on purpose. This mockup is a way to present the idea and the design, not the full application.
 
 ## Screenshots
 
